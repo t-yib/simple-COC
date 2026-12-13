@@ -9,6 +9,6 @@ My first big Python game.
 - Town Hall system
 
 ## How to run
-python cocv2.py
+just run the code and have fun
 
 Made with Python
